@@ -5,8 +5,8 @@ This is a sample ecommerce solution with React.
 ## Table of contents
 
 - [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
+  - [The goal](#the-goal)
+  - [Screenshots](#screenshots)
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
@@ -16,11 +16,11 @@ This is a sample ecommerce solution with React.
 
 ## Overview
 
-### The challenge
+### The goal
 
 Users should be able to:
 
-- View the optimal layout for the site depending on their device's screen size
+- View the layout for the ecommerce site depending on their device's screen size
 - See hover states for all interactive elements on the page
 - Navigate through the different nav options
 - Open a lightbox gallery by clicking on the large product image
@@ -28,7 +28,7 @@ Users should be able to:
 - Add items to the cart
 - View the cart and remove items from it
 
-### Screenshot
+### Screenshots
 
 ![Mobile Screenshot](./screenshots/sc1.png)
 ![Desktop Screenshot 1](./screenshots/sc2.png)
@@ -37,10 +37,9 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Github Repository](https://github.com/Kijimai/ecommerce-vite-react)
-- Live Site URL: [Netlify Hosted Website](https://ecommerce-reactjs-vite.netlify.app/)
+- Repo URL: [Github Repository](https://github.com/rominamilano/ecommerce-react)
 
-## My process
+## They process
 
 ### Built with
 
@@ -52,9 +51,7 @@ Users should be able to:
 
 ### What I learned
 
-This project was by far the most difficult frontend mentor project I've ever undertaken. Though challenging, it was quite a fun and valuable learning experience for me.
-
-I wanted to make use of and try ViteJS to initialize this project with React and style the components with styled components for quicker development and easier maintainability. It also has the potential to be a minor component for a larger, fullstack version of this project.
+This project has the purpose to demostrate my skills in React. It was a great opportunity to put together the work done through the years.
 
 #### Initializing with ViteJS was easy:
 
@@ -62,7 +59,7 @@ I wanted to make use of and try ViteJS to initialize this project with React and
  npm create vite@latest
 ```
 
-to start the process and choosing React as the template for the project. For now I opted for Vanilla Javascript instead of Typescript but in future project I will begin integrating Typescript to get more practice with it.
+to start the process and choosing React as the template for the project. I chose Vanilla Javascript instead of Typescript but in future project I will begin integrating Typescript to get more practice with it.
 
 #### Using Styled Components:
 
@@ -112,6 +109,6 @@ switch (action.type) {
 
 ## Author
 
-- Website - [JibbyCodes](https://jdbucog.netlify.com/)
-- Frontend Mentor - [@Kijimai](https://www.frontendmentor.io/profile/Kijimai)
+Romina Milano https://www.linkedin.com/in/rominamilano/
+# ecommerce-react
 # ecommerce-react
