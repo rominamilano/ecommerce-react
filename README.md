@@ -1,4 +1,4 @@
-# Frontend Mentor - E-commerce product page solution
+# Ecommerce solution with React
 
 This is a sample ecommerce solution with React.
 
